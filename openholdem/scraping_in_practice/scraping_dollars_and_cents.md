@@ -15,5 +15,5 @@ r\$c0limitsX/s\$c0limitsX regions:
   the number to be multiplied by 1000 or 1000000 respectively
 
 <figure>
-<img src="images_scraping_dollars_and_cents/344b87l.jpg" />
+<img src="images/openholdem/scraping_in_practice/scraping_dollars_and_cents/344b87l.jpg" />
 </figure>

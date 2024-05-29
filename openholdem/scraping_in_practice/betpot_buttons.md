@@ -13,7 +13,7 @@ Betpot buttons work very similar to normal buttons.
   label. Its type and action is defined by its naming.
 
 <figure>
-<img src="images_betpot_buttons/OS_betpot_3_4button.png" />
+<img src="images/openholdem/scraping_in_practice/betpot_buttons/OS_betpot_3_4button.png" />
 </figure>
 
 # Confirming Betpot Actions

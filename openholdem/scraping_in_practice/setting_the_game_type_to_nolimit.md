@@ -46,5 +46,5 @@ Using OpenScrape:
 
 4.  Live happily ever after.
 
-![image](images_setting_gametype/force_nl.jpg)
-![image](images_setting_gametype/force_nl2.jpg)
+![image](images/openholdem/scraping_in_practice/setting_gametype/force_nl.jpg)
+![image](images/openholdem/scraping_in_practice/setting_gametype/force_nl2.jpg)

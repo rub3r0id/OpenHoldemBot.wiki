@@ -31,5 +31,5 @@
 <br>
 
 <figure>
-<img src="openppl.jpg" />
+<img src="images/openppl.jpg" />
 </figure>

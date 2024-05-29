@@ -1,4 +1,5 @@
 Welcome to the OpenHoldemBot Wiki
 
-* [OpenHoldem](openholdem/openholdem.md)
-* [OpenPPL](openppl/openppl.md)
+You can read here detailed information about
+* ### [OpenHoldem](openholdem/openholdem)
+* ### [OpenPPL](openppl/openppl)

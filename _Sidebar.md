@@ -24,9 +24,9 @@
 		* [[Openholdem directory|openholdemdirectory]]
 		* [[Finding a table map|findingatablemap]]
 		* [[Uninstallation|uninstallation]]
-	* License: gpl v3
-		* [[License: gpl v3|LICENSE]]
-		* [Frequently asked questions about the gnu licenses](https://www.gnu.org/licenses/gpl-faq.html)
+	* License: GPL V3
+		* [[License: GPL V3|LICENSE]]
+		* [FAQ about the GNU Licenses](https://www.gnu.org/licenses/gpl-faq.html)
 * The software
 	* Gui
 		* [[Main menu|main_menu]]
@@ -162,7 +162,7 @@
 * Introduction
 	* [[Contributors|contributors]]
 	* [[What Is OpenPPL?|what_is_openppl]]
-	* [[License - GPL|LICENSE]]
+	* [[License: GPL V3|LICENSE]]
 * OpenPPL is The Language
 	* [[Structure Of OpenPPL|structure_of_a_ppl_file]]
 	* [[Hand And Board Expressions|hand_and_board_expressions]]

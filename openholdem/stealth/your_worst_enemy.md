@@ -12,7 +12,7 @@ less. But most casinos accept and even like botters, because they
 usually are good customers:
 
 <figure>
-<img src="images/openholdem/stealth/robostars.jpg" />
+<img src="images/openholdem/stealthpractice/robostars.jpg" />
 </figure>
 
 - botters provide traffic and playing opportunities for the recreational

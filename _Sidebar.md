@@ -156,7 +156,6 @@
 	* [[Outdated features and known incompatibilities|incompatibilities]]
 	* [[Contributing to the manual|contributing_to_the_manual]]
 <br>
-<br>
 
 # OpenPPL
 * Introduction

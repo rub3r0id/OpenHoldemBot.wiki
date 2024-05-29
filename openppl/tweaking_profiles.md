@@ -12,7 +12,7 @@ everything so that it overrides the current code. Higher position –
 higher priority.
 
 <figure>
-<img src="images/tweaking_profiles.JPG" />
+<img src="images/openppl/tweaking_profiles.JPG" />
 </figure>
 
 ## Why “WHEN Others”?

@@ -14,5 +14,5 @@ sleep while your poker bot plays for you. Nothing better than making
 money while you sleep!
 
 <figure>
-<img src="images/oh_zippy_2005.jpg" />
+<img src="images/openholdem/automation/oh_zippy_2005.jpg" />
 </figure>

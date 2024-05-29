@@ -171,7 +171,7 @@ fold.</td>
 </table>
 
 <figure>
-<img src="images/debugtab_limits.jpg" />
+<img src="images/openholdem/symbols/debugtab_limits.jpg" />
 </figure>
 
 ## Tournament Info
@@ -274,7 +274,7 @@ dealposition-symbols will consider the following players as dealt
 | betpositionrais | the bet position of the raising player (1-10) |
 
 <figure>
-<img src="images/debug_tab_positions.jpg" />
+<img src="images/openholdem/symbols/debug_tab_positions.jpg" />
 </figure>
 
 ## Probabilities 
@@ -711,7 +711,7 @@ including the blinds</td>
 | flagbits | flag button bits 19-0 - 1=pressed 0=notpressed              |
 
 <figure>
-<img src="images/flags_toolbar.jpg" />
+<img src="images/openholdem/symbols/flags_toolbar.jpg" />
 </figure>
 
 The flags toolbar is used to set internal OpenHoldem flag symbols
@@ -1224,7 +1224,7 @@ can use this to track which part of your formula is to blame for the
 action taken by OpenHoldem.
 
 <figure>
-<img src="images/log$_symbol.jpg" />
+<img src="images/openholdem/symbols/log$_symbol.jpg" />
 </figure>
 
 <div class="rem*">
@@ -1266,7 +1266,7 @@ The symbol msgbox\$TEXT will evaluate to 0. An example:
     WHEN Others RETURN (Call + msgbox$WOOHOO_NPreflop_Bworks_D) FORCE
 
 <figure>
-<img src="images/msgbox.jpg" />
+<img src="images/openholdem/symbols/msgbox.jpg" />
 </figure>
 
 ## ICM calculator

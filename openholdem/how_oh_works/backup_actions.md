@@ -22,7 +22,7 @@ but could not get executed.
 ## OpenPPL and Backup-Actions
 
 <figure>
-<img src="images/openppl_backup_actions.jpg" />
+<img src="images/openholdem/how_oh_works/openppl_backup_actions.jpg" />
 </figure>
 
 OpenPPL is different: there is no way to control each possible action

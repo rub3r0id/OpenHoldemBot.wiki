@@ -13,7 +13,7 @@ certainly would have bought one ourselves, rather than spending the
 thousands of hours to create this framework!
 
 <figure>
-<img src="images/star_money.jpg" />
+<img src="images/openholdem/introduction/star_money.jpg" />
 </figure>
 
 OpenHoldem does not allow for automated collusion. Poker botting

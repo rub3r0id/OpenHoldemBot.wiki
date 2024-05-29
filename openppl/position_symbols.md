@@ -11,7 +11,7 @@ early positions will be missing (EP1 — EP2, etc.). Symbols like
 “Button”.
 
 <figure>
-<img src="images/positions_at_the_table.jpg" />
+<img src="images/openppl/positions_at_the_table.jpg" />
 </figure>
 
 <table>

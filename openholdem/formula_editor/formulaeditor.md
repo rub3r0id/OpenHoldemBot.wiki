@@ -16,5 +16,5 @@ right:
   handlist
 
 <figure>
-<img src="images/formula_editor.jpg" />
+<img src="images/openholdem/formula_editor/formula_editor.jpg" />
 </figure>

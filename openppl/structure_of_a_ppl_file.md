@@ -116,7 +116,7 @@ chapter “Building Symbols On Your Own”.
 ## Controlflow of Open-Ended When-Conditions
 
 <figure>
-<img src="images/when_conditions_control_flow.png" />
+<img src="images/openppl/when_conditions_control_flow.png" />
 </figure>
 
 ## Structure Of A PPL-File

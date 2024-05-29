@@ -1,7 +1,7 @@
 # Pokersites and Security
 
 <figure>
-<img src="images/pokersites_security.jpg" />
+<img src="images/openholdem/stealthpractice/pokersites_security.jpg" />
 </figure>
 
 ## Remarks
@@ -37,7 +37,7 @@
     these bots are fewer and more sophisticated.  
 
     <figure>
-    <img src="images/egor_site_x.jpg" />
+    <img src="images/openholdem/stealthpractice/egor_site_x.jpg" />
     </figure>
 
 8.  Merge: supported by Shanky in the past until a mass-ban out of the

@@ -58,6 +58,6 @@ necessary information as command-line-parameters:
 | Target-amount (in dollars)                 |
 
 <figure>
-<img src="images/pokerstars_poker_table.jpg" />
+<img src="images/openholdem/automation/pokerstars_poker_table.jpg" />
 <figcaption>Rebuy</figcaption>
 </figure>

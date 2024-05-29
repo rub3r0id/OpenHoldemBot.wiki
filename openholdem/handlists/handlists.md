@@ -4,7 +4,7 @@
 
 <figure>
 <img
-src="images/handlist_editor_matrix.jpg" />
+src="images/openholdem/handlists/handlist_editor_matrix.jpg" />
 </figure>
 
 The OpenHoldem Hand List editor is displayed when you click on the “3x3

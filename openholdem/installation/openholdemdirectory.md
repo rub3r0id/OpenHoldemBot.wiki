@@ -1,7 +1,7 @@
 # OpenHoldem Directory
 
 <figure>
-<img src="images/installation.jpg" />
+<img src="images/openholdem/installation/installation.jpg" />
 </figure>
 
 In the OpenHoldem directoryyou will find the following files and

@@ -24,10 +24,10 @@ OpenPPL-symbol. So once you have entered the symbols in question click
 OpenHoldem will evaluate your expressions and show you their values.
 Anything wrong with them?
 
-<img src="images/debug_tab_pokerstars.jpg"
+<img src="images/openppl/debug_tab_pokerstars.jpg"
 style="width:7.27778in;height:5.08333in" alt="image" />
 
-<img src="images/pokerstars_nl_25.jpg"
+<img src="images/openppl/pokerstars_nl_25.jpg"
 style="width:7.31944in;height:5.27778in" alt="image" />
 
 Everything is correct with this screenshot. But if something is wrong,

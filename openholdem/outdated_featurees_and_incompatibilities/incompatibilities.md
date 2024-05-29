@@ -21,7 +21,7 @@ activities are simply illegal in every country of the world, and — even
 more important — because we consider them unfair too.
 
 <figure>
-<img src="images/winholdem_table.gif" />
+<img src="images/openholdem/outdated_featurees_and_incompatibilities/winholdem_table.gif" />
 </figure>
 
 ## TableMaps

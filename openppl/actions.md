@@ -132,7 +132,7 @@ Please note:
       ##f$prefold##
           WHEN (NOT ((Hand$AA) OR (Hand$KK))) Fold FORCE
 
-  <img src="images/pokerstars_unstable_gamestate.png"
+  <img src="images/openppl/pokerstars_unstable_gamestate.png"
   style="width:7.30556in;height:1.75in" alt="image" />  
   ”Fold when I don’t have a good hand”. But here your good hand can not
   get recognized because your aces get only displayed partially. Your

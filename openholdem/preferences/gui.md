@@ -3,7 +3,7 @@
 GUI preferences control how the OpenHoldem GUI operates on startup.
 
 <figure>
-<img src="images/preferences_gui.jpg" />
+<img src="images/openholdem/preferences/preferences_gui.jpg" />
 </figure>
 
 - *Start minimized:* This option will cause OpenHoldem to start in

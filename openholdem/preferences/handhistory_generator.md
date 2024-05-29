@@ -7,5 +7,5 @@ and PokerTracker support. If enabled the hand histories can be found in
 the directory “OpenHoldem/Hand_Histories/\<SESSION_ID\>/”.
 
 <figure>
-<img src="images/preferences_handhistory.jpg" />
+<img src="images/openholdem/preferences/preferences_handhistory.jpg" />
 </figure>

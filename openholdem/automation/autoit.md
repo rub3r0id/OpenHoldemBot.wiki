@@ -3,7 +3,7 @@
 The general tool of choice for automation is AutoIt
 (<http://autoitscript.com>).
 
-![image](images/autoit10wallthumb.jpg)
+![image](images/openholdem/automation/autoit10wallthumb.jpg)
 
 AutoIt is a free (as in beer – this is not an open source program)
 Windows scripting language and execution engine. From the web site

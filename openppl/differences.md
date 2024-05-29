@@ -160,7 +160,7 @@ identifier instead of an action and will warn you about that. But at the
 moment you need to take care about the latter case.
 
 <figure>
-<img src="images/oh_random.jpg" />
+<img src="images/openppl/oh_random.jpg" />
 </figure>
 
 ## Keyword “Set” For User-Defined Variables

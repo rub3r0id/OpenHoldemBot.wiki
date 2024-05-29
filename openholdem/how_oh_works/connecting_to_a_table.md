@@ -10,7 +10,7 @@ problems connecting to your target poker window. The following steps are
 taken to identify which windows on your screen are valid poker tables.
 
 <figure>
-<img src="images/connecting_to_a_table.jpg" />
+<img src="images/openholdem/how_oh_works/connecting_to_a_table.jpg" />
 </figure>
 
 1.  A list of all visible top level windows that have a non-blank

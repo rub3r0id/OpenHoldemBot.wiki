@@ -12,7 +12,7 @@ feature called “Problem Solver” that will assist you a little bit up to
 the point where OpenHoldem is able to act.
 
 <figure>
-<img src="images/menu_problem_solver.jpg" />
+<img src="images/openholdem/favourite_failures/menu_problem_solver.jpg" />
 </figure>
 
 But it won’t hurt if you read on and learn to know these potential
@@ -55,7 +55,7 @@ below shows a FullTilt mini-table, where the regions for player-names
 and balances partially overlap.
 
 <figure>
-<img src="images/balance_stability.jpg" />
+<img src="images/openholdem/favourite_failures/balance_stability.jpg" />
 </figure>
 
 There are several counter-meassures that will help you to deal with such
@@ -107,7 +107,7 @@ formula-editor.
      = myturnbits
 
 <figure>
-<img src="images/debug_tab.jpg" />
+<img src="images/openholdem/favourite_failures/debug_tab.jpg" />
 </figure>
 
 If you want to investigate in detail how OpenHoldem did choose a
@@ -448,13 +448,13 @@ mouse-clicks and keyboard-events. To fix this just modify the
 permissions like below.
 
 <figure>
-<img src="images/uac_bring_settings.jpg" />
+<img src="images/openholdem/favourite_failures/uac_bring_settings.jpg" />
 </figure>
 
 If all else fails run OpenHoldem as administrator.
 
-![image](images/uac_oh_settings_01.png)
+![image](images/openholdem/favourite_failures/uac_oh_settings_01.png)
 
 <figure>
-<img src="images/uac_oh_settings_02.png" />
+<img src="images/openholdem/favourite_failures/uac_oh_settings_02.png" />
 </figure>

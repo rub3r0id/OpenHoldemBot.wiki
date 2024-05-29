@@ -66,14 +66,14 @@ The log files are saved in C:/prwlog/handnumber/ folder, this is how the
 log files look like, once they have been converted with gnuplot into
 images:
 
-![image](images/suitlog_chair0_round1_logparam0_suitlog_0.jpg)
+![image](images/openholdem/dll_tutorial/suitlog_chair0_round1_logparam0_suitlog_0.jpg)
 
 This is a log of all 1326 hands, on the top left are the suited hands on
 the bottom right are the unsuited hands.
 
-![image](images/suitlog_chair0_round1_logparam0_suitlog_1.jpg)
+![image](images/openholdem/dll_tutorial/suitlog_chair0_round1_logparam0_suitlog_1.jpg)
 
-![image](images/suitlog_chair0_round1_logparam0_suitlog_2.jpg)
+![image](images/openholdem/dll_tutorial/suitlog_chair0_round1_logparam0_suitlog_2.jpg)
 
 These 2 are 2 out of 10 more logs seperated by all suit combinations.
 Now to obtain these log pics you need gnuplot, as the DLL saves a

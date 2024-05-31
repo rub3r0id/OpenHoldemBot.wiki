@@ -12,7 +12,7 @@ Welcome to the OpenHoldemBot Wiki
 	* [Real-money botting](#real-money-botting)
 	* [Various topics](#various-topics)
 * OpenPPL
-	* [Introduction](#introduction)
+	* [Introduction](#openppl-introduction)
 	* [OpenPPL is The Language](#openppl-is-the-language)
 	* [OpenPPL Symbols](#openppl-symbols)
 	* [OpenPPL In Practice](#openppl-in-practice)
@@ -205,7 +205,7 @@ Welcome to the OpenHoldemBot Wiki
 <img src="images/openppl.jpg" width="200" height="200"/>
 </figure>
 
-## Introduction
+## OpenPPL Introduction
 * [[Contributors|contributors]]
 * [[What Is OpenPPL?|what_is_openppl]]
 * [[License - GPL|LICENSE]]

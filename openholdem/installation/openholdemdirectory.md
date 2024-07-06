@@ -15,7 +15,7 @@ sub-directories:
   by the versus symbols. As the versus database is quite large and does
   not change it is not included in the archives with recent executables.
   It is available at
-  <https://github.com/OpenHoldem/openholdembot/blob/master/versus.bin/versus.bin_for_OpenHoldem_2007-10-13.rar?raw=true>
+  <https://github.com/Lab0ne/openholdembot/blob/master/versus.bin/versus.bin_for_OpenHoldem_2007-10-13.rar?raw=true>
   and should be extracted to the OpenHoldem directory.
 
 - A file with .ini extensions — this is the configuration file with your

@@ -10,7 +10,7 @@ Fixed Limit died slowly and so Winngy decided to donate his
 hand-ranking-system to the OpenHoldem project. Our member HTC added his
 outs-counter. Both are combined in a library, which can be downloaded
 from
-<https://github.com/OpenHoldem/openholdembot/blob/master/mh_str_Handstrength_Library/mh_str_Handstrength_Library.ohf>.To
+<https://github.com/Lab0ne/openholdembot/blob/master/mh_str_Handstrength_Library/mh_str_Handstrength_Library.ohf>.To
 make use of these functions just include this library in your bot-logic.
 
 | Symbol | Meaning |

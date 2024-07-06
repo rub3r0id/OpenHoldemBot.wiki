@@ -5,7 +5,7 @@
 - Discussion forums: <http://www.maxinmontreal.com/forums>
 
 - Binary package download site:
-  <https://github.com/OpenHoldem/openholdembot/releases>
+  <https://github.com/Lab0ne/openholdembot/releases>
 
 - License, GPL v3: <a href="http://www.gnu.org/copyleft/gpl.html "
   class="uri">http://www.gnu.org/copyleft/gpl.html </a>

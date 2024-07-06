@@ -12,5 +12,7 @@ team or make a pull request to <https://github.com/Lab0ne/openholdem-wiki>.
 
 ## Technical reference for developers
 
-- the sources of this manual can be checked out from
-  <https://github.com/Lab0ne/openholdem-wiki>
+- The sources of this manual can be checked out from
+  <https://github.com/Lab0ne/openholdembot-wiki> 
+- It has to be published with 
+`git clone https://github.com/Lab0ne/openholdembot.wiki.git` repository
